@@ -1,6 +1,5 @@
 # Serato Z2 Launcher
-
-This app resolves a conflict caused by the NIHardwareService when using the Traktor Z2 with Serato DJ.
+A simplified fix for people who use the Traktor Z2 with Serato DJ on Windows.
 
 ## Why is this needed?
 On Windows systems, Native Instruments runs the NIHardwareService in the background. This service can interfere with the Traktor Z2 when used with Serato DJ, causing issues such as:
