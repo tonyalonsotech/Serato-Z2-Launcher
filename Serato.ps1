@@ -1,6 +1,6 @@
-# =========================================
-# Serato launcher with proper NI service restart
-# =========================================
+# -----------------------------
+# Serato Launcher for Taktor Z2
+# -----------------------------
 
 $niProcessName = "NIHardwareService"
 $seratoPath = "C:\Program Files\Serato\Serato DJ Pro\Serato DJ Pro.exe"
